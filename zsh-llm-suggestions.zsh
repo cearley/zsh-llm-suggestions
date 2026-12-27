@@ -1,0 +1,1 @@
+src/zsh_llm_suggestions/data/zsh-llm-suggestions.zsh
